@@ -1,4 +1,14 @@
 Please see Issue [#402](https://github.com/beardedspice/beardedspice/issues/402).
 
-In short, follow this image to enable Javascript from Apple Events.
-![](https://cloud.githubusercontent.com/assets/12689/15456636/3eac6872-2087-11e6-891b-234d2c4323de.png)
+You must enable "Allow Javascript to run from Apple Events" in Safari. To do this, follow these steps:
+
+* Safari > Preferences > Advanced. Check "Show Develop menu in menu bar."
+
+![](https://i.imgur.com/h0A24i2.png)
+
+* Develop > Allow Javascript to run from Apple Events. 
+
+![](https://i.imgur.com/jcEhHRA.png)
+
+* Enter your password to change this setting on your machine. 
+* Quit and restart beardedspice. 
