@@ -1,6 +1,6 @@
 # Checklists of various types for PRs
 
-## Web Browser Strategy
+## New Web Browser Strategy
 - Lint is a process of validating code style and syntax such that it compiles, runs, and is human readable consistent with other similar filetypes.
 
 - [ ] Passes Lint
@@ -10,7 +10,7 @@
 - [ ] Passes all other implemented JS
 
 
-## Objective-C code
+## Added Objective-C code
 
 - [ ] Passes Syntax Check
 - [ ] Passes Compilation
