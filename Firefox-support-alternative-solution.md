@@ -1,7 +1,10 @@
 # Firefox is not currently supported by beardedspice.
-There is however an existing feature called `media.hardwaremediakeys.enabled` in the configuration settings `about:config`
 
-## How to activate the feature
+There is however a "media control feature" available in Firefox version 81 and above [[1]](https://support.mozilla.org/kb/control-audio-or-video-playback-your-keyboard). If it is disabled, you can enable it in the preferences: `Preferences -> General -> Control media via keyboard, headset, or virtual interface`
+
+For older versions of Firefox, you can enable it via `about:config` by setting `media.hardwaremediakeys.enabled`, as shown below.
+
+## How to activate the feature in Firefox versions before 81
 
 1. navigate to `about:config` in the address bar.
 ![accessing about:config in the URL bar](https://i.imgur.com/Y11mm66.png)
